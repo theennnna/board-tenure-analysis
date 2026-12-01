@@ -4,11 +4,11 @@ title: "The University of Hong Kong\n\\par\nACCT 3112 Accounting Data Management
 author: |
   Group 28
   \tabularnewline
-  Ho Sze Wai 3036239968
+  Ho Sze Wai 
   \tabularnewline
-  Li Yu Sheung 3036239009
+  Li Yu Sheung 
   \tabularnewline
-  Liu Hong Kiu Anna 3036240254
+  Liu Hong Kiu Anna 
 date: "`r Sys.Date()`"
 output:
   html_document:
